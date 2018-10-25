@@ -4,13 +4,9 @@ Modal
 **Typical render usage:**
 
 ```js
-const ModalExample = () => (
-  <Modal>
-    Example Content
-  </Modal>
-);
-
-export default ModalExample;
+<Modal>
+             Example Content
+           </Modal>
 ```
 ---
 **Generated Styles:**

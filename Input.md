@@ -4,13 +4,9 @@ Input
 **Typical render usage:**
 
 ```js
-const InputExample = () => (
-  <Input>
-    Example Content
-  </Input>
-);
-
-export default InputExample;
+<Input>
+             Example Content
+           </Input>
 ```
 ---
 **Generated Styles:**

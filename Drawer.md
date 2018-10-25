@@ -4,9 +4,9 @@ Drawer
 **Typical render usage:**
 
 ```js
-const DrawerExample = () => <Drawer>Example Content</Drawer>;
-
-export default DrawerExample;
+<Drawer>
+             Example Content
+           </Drawer>
 ```
 ---
 **Generated Styles:**

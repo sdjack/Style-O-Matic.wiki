@@ -4,18 +4,14 @@ Accordion
 **Typical render usage:**
 
 ```js
-const AccordionExample = () => (
-  <Accordion>
-    <Accordion.Title>
-      Example Title
-    </Accordion.Title>
-    <Accordion.Content>
-      Example Content
-    </Accordion.Content>
-  </Accordion>
-);
-
-export default AccordionExample;
+<Accordion>
+   <Accordion.Title>
+     Example Title
+   </Accordion.Title>
+   <Accordion.Content>
+     Example Content
+   </Accordion.Content>
+ </Accordion>
 ```
 ---
 **Generated Styles:**

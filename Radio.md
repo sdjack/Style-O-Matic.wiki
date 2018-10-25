@@ -4,13 +4,9 @@ Radio
 **Typical render usage:**
 
 ```js
-const RadioExample = () => (
-  <Radio>
-    Example Content
-  </Radio>
-);
-
-export default RadioExample;
+<Radio>
+             Example Content
+           </Radio>
 ```
 ---
 **Generated Styles:**

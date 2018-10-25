@@ -4,13 +4,9 @@ Header
 **Typical render usage:**
 
 ```js
-const HeaderExample = () => (
-  <Header>
-    Example Content
-  </Header>
-);
-
-export default HeaderExample;
+<Header>
+             Example Content
+           </Header>
 ```
 ---
 **Generated Styles:**

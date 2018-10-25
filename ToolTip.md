@@ -4,13 +4,9 @@ ToolTip
 **Typical render usage:**
 
 ```js
-const ToolTipExample = () => (
-  <div>
-    <ToolTip position="right">Example Tooltip</ToolTip>
-  </div>
-);
-
-export default ToolTipExample;
+<div>
+   <ToolTip position="right">Example Tooltip</ToolTip>
+ </div>
 ```
 ---
 **Generated Styles:**

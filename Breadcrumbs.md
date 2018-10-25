@@ -4,11 +4,7 @@ Breadcrumbs
 **Typical render usage:**
 
 ```js
-const BreadcrumbsExample = () => (
-  <Breadcrumbs path="/demo/page1/page2/page3/page4" />
-);
-
-export default BreadcrumbsExample;
+<Breadcrumbs path="/demo/page1/page2/page3/page4" />
 ```
 ---
 **Generated Styles:**

@@ -4,13 +4,9 @@ Footer
 **Typical render usage:**
 
 ```js
-const FooterExample = () => (
-  <Footer>
-    Example Content
-  </Footer>
-);
-
-export default FooterExample;
+<Footer>
+   Example Content
+ </Footer>
 ```
 ---
 **Generated Styles:**

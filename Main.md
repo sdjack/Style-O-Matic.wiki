@@ -4,13 +4,9 @@ Main
 **Typical render usage:**
 
 ```js
-const MainExample = () => (
-  <Main>
-    Example Content
-  </Main>
-);
-
-export default MainExample;
+<Main>
+             Example Content
+           </Main>
 ```
 ---
 **Generated Styles:**

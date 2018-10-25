@@ -4,9 +4,9 @@ Toasts
 **Typical render usage:**
 
 ```js
-const ToastsExample = () => <Toasts>Example Content</Toasts>;
-
-export default ToastsExample;
+<Toasts>
+             Example Content
+           </Toasts>
 ```
 ---
 **Generated Styles:**

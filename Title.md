@@ -4,13 +4,9 @@ Title
 **Typical render usage:**
 
 ```js
-const TitleExample = () => (
-  <Title>
-    Example Content
-  </Title>
-);
-
-export default TitleExample;
+<Title>
+             Example Content
+           </Title>
 ```
 ---
 **Generated Styles:**

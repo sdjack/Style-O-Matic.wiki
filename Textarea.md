@@ -4,13 +4,9 @@ Textarea
 **Typical render usage:**
 
 ```js
-const TextareaExample = () => (
-  <Textarea>
-    Example Content
-  </Textarea>
-);
-
-export default TextareaExample;
+<Textarea>
+             Example Content
+           </Textarea>
 ```
 ---
 **Generated Styles:**

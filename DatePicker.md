@@ -4,11 +4,7 @@ DatePicker
 **Typical render usage:**
 
 ```js
-const DatePickerExample = () => (
-  <DatePicker label="DatePicker" inputenabled iconenabled />
-);
-
-export default DatePickerExample;
+<DatePicker label="DatePicker" inputenabled iconenabled />
 ```
 ---
 **Generated Styles:**

@@ -4,21 +4,17 @@ ToolBar
 **Typical render usage:**
 
 ```js
-const ToolBarExample = () => (
-  <ToolBar raised>
-    <ToolBar.Content contentAlign="left">
-      <ToolBar.Title>TITLE</ToolBar.Title>
-      <ToolBar.Button>Button</ToolBar.Button>
-      <ToolBar.Button>Button</ToolBar.Button>
-    </ToolBar.Content>
-    <ToolBar.Content contentAlign="right">
-      <ToolBar.Text>Raised</ToolBar.Text>
-      <ToolBar.Text>Example</ToolBar.Text>
-    </ToolBar.Content>
-  </ToolBar>
-);
-
-export default ToolBarExample;
+<ToolBar raised>
+   <ToolBar.Content contentAlign="left">
+     <ToolBar.Title>TITLE</ToolBar.Title>
+     <ToolBar.Button>Button</ToolBar.Button>
+     <ToolBar.Button>Button</ToolBar.Button>
+   </ToolBar.Content>
+   <ToolBar.Content contentAlign="right">
+     <ToolBar.Text>Raised</ToolBar.Text>
+     <ToolBar.Text>Example</ToolBar.Text>
+   </ToolBar.Content>
+ </ToolBar>
 ```
 ---
 **Generated Styles:**

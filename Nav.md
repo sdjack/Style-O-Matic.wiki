@@ -4,13 +4,9 @@ Nav
 **Typical render usage:**
 
 ```js
-const NavExample = () => (
-  <Nav>
-    Example Content
-  </Nav>
-);
-
-export default NavExample;
+<Nav>
+             Example Content
+           </Nav>
 ```
 ---
 **Generated Styles:**

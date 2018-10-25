@@ -4,16 +4,12 @@ ButtonBar
 **Typical render usage:**
 
 ```js
-const ButtonBarExample = () => (
-  <ButtonBar>
-    <ButtonBar.Button>1</ButtonBar.Button>
-    <ButtonBar.Button>2</ButtonBar.Button>
-    <ButtonBar.Button>3</ButtonBar.Button>
-    <ButtonBar.Button>4</ButtonBar.Button>
-  </ButtonBar>
-);
-
-export default ButtonBarExample;
+<ButtonBar>
+   <ButtonBar.Button>1</ButtonBar.Button>
+   <ButtonBar.Button>2</ButtonBar.Button>
+   <ButtonBar.Button>3</ButtonBar.Button>
+   <ButtonBar.Button>4</ButtonBar.Button>
+ </ButtonBar>
 ```
 ---
 **Generated Styles:**

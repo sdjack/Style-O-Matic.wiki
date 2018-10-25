@@ -4,13 +4,9 @@ Select
 **Typical render usage:**
 
 ```js
-const SelectExample = () => (
-  <Select>
-    Example Content
-  </Select>
-);
-
-export default SelectExample;
+<Select>
+             Example Content
+           </Select>
 ```
 ---
 **Generated Styles:**

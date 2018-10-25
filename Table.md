@@ -4,13 +4,34 @@ Table
 **Typical render usage:**
 
 ```js
-const TableExample = () => (
-  <Table>
-    Example Content
-  </Table>
-);
-
-export default TableExample;
+<Table bordered panel>
+   {Table.FactoryData({
+     head: [
+       [
+         {
+           content: "Name",
+           filterable: true
+         },
+         {
+           content: "Email",
+           editable: true
+         },
+         {
+           content: "ID",
+           sortable: true
+         }
+       ]
+     ],
+     body: [
+       ["Default User", "generic@email.com", "001"],
+       ["Another User", "another@email.com", "002"],
+       ["Mystery User", "mystery@email.com", "003"],
+       ["Ignored User", "ignored@email.com", "004"],
+       ["Broken User", null, "005"],
+       [null, "ghost@email.com", "000"]
+     ]
+   })}
+ </Table>
 ```
 ---
 **Generated Styles:**

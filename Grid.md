@@ -4,13 +4,9 @@ Grid
 **Typical render usage:**
 
 ```js
-const GridExample = () => (
-  <Grid>
-    Example Content
-  </Grid>
-);
-
-export default GridExample;
+<Grid>
+             Example Content
+           </Grid>
 ```
 ---
 **Generated Styles:**

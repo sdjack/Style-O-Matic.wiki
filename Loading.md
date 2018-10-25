@@ -4,13 +4,9 @@ Loading
 **Typical render usage:**
 
 ```js
-const LoadingExample = () => (
-  <Loading>
-    Example Content
-  </Loading>
-);
-
-export default LoadingExample;
+<Loading>
+             Example Content
+           </Loading>
 ```
 ---
 **Generated Styles:**
